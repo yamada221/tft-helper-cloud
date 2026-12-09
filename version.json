@@ -1,6 +1,6 @@
 {
-  "LatestVersion": "9.1.0",
-  "ReleaseNotes": "S19 海克斯科技一体化单画布面板 + 7站78套S/A阵容 + 345海克斯图标 + 云更新",
+  "LatestVersion": "9.1.1",
+  "ReleaseNotes": "1. 修复「清空」一键清空前/中/后期全部阶段；2. 新增钱不够/备战席满单槽位智能暂缓 2.5 秒（不关闭选牌助手总开关，有钱或刷新自动恢复）。",
   "DownloadUrl": "https://github.com/yamada221/tft-helper-cloud/releases/latest",
-  "UpdatedAt": "2026-12-08T19:55:51-05:00"
+  "UpdatedAt": "2026-12-08T20:07:11-05:00"
 }
