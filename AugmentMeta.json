@@ -1,0 +1,2790 @@
+{
+  "Augments": [
+    {
+      "Key": "DA_18_FOURcing",
+      "ZhName": "四之力",
+      "Tier": "gold",
+      "IconFile": "DA_18_FOURcing.png",
+      "Desc": "获得一个随机4费弈子。该弈子每携带1件装备，你的队伍获得100生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_18_WeightTheWorth",
+      "ZhName": "等待得值",
+      "Tier": "gold",
+      "IconFile": "DA_18_WeightTheWorth.png",
+      "Desc": "你首次将1个弈子升至3星时，在剩余游戏时间内的每回合都会获得1个其1星复制体。将与该弈子相同的弈子再次升至3星时，还会提供更多的1星复制体。获得1个【次级英雄复制器】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_AimHigh",
+      "ZhName": "志存高远",
+      "Tier": "gold",
+      "IconFile": "DA_19_AimHigh.png",
+      "Desc": "你接下来2次购买1个独特的可解锁5费弈子时，获得该弈子的1件推荐装备。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_ArcanistCirclet",
+      "ZhName": "法师之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_ArcanistCirclet.png",
+      "Desc": "获得1个【法师纹章】、1个【女神之泪】和1个【斯维因】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_ArcanistCrown",
+      "ZhName": "法师之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_ArcanistCrown.png",
+      "Desc": "获得1个【法师纹章】、1个【珠光护手】和1个【斯维因】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_ChoreographerCirclet",
+      "ZhName": "编舞师之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_ChoreographerCirclet.png",
+      "Desc": "获得1个【编舞师纹章】、1个【巨人腰带】和1个【盖伦】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_ChoreographerCrown",
+      "ZhName": "编舞师之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_ChoreographerCrown.png",
+      "Desc": "获得1个【编舞师纹章】、1个【适应性头盔】和1个【辛德拉】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_DemonVisionCirclet",
+      "ZhName": "摇滚恶魔之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_DemonVisionCirclet.png",
+      "Desc": "获得1个【摇滚恶魔纹章】、1个【无用大棒】和1个【斯维因】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_DemonVisionCrown",
+      "ZhName": "摇滚恶魔之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_DemonVisionCrown.png",
+      "Desc": "获得1个【摇滚恶魔纹章】、1个【正义之手】和1个【卡蜜尔】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_HeartsteelCirclet",
+      "ZhName": "心之钢之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_HeartsteelCirclet.png",
+      "Desc": "获得1个【心之钢纹章】、1个【拳套】和1个【奎桑提】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_HeartsteelCrown",
+      "ZhName": "心之钢之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_HeartsteelCrown.png",
+      "Desc": "获得1个【心之钢纹章】、1个【坚定之心】和1个【奎桑提】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_HeartsteelPrismaticTour",
+      "ZhName": "棱彩巡演：心之钢",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_HeartsteelPrismaticTour.png",
+      "Desc": "获得【心之钢】棱彩任务、3个【心之钢】弈子、1个【幸运装备宝箱】和7金币。 在【(7)心之钢】激活时，让【心之钢】友军造成伤害、格挡伤害和治疗生命值！",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_HeartsteelPrismaticTourPlus",
+      "ZhName": "棱彩巡演：心之钢+",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_HeartsteelPrismaticTourPlus.png",
+      "Desc": "获得【心之钢】棱彩任务、3个【心之钢】弈子、3件基础装备和2金币。 在激活【(7)心之钢】的情况下，让【心之钢】友军造成伤害、格挡伤害和治疗生命值！",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_HitmakerCirclet",
+      "ZhName": "音乐制作人之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_HitmakerCirclet.png",
+      "Desc": "获得1个【音乐制作人纹章】、1个【暴风大剑】和1个【赛娜】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_HitmakerCrown",
+      "ZhName": "音乐制作人之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_HitmakerCrown.png",
+      "Desc": "获得1个【音乐制作人纹章】、1个【无尽之刃】和1个【赛娜】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_IllBeatsCirclet",
+      "ZhName": "大触打击乐之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_IllBeatsCirclet.png",
+      "Desc": "获得1个【大触打击乐纹章】、1个【女神之泪】和1个【德莱文】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_IllBeatsCrown",
+      "ZhName": "大触打击乐之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_IllBeatsCrown.png",
+      "Desc": "获得1个【大触打击乐纹章】、1个【朔极之矛】和1个【德莱文】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_IonicSparkCirclet",
+      "ZhName": "离子火花之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_IonicSparkCirclet.png",
+      "Desc": "获得1个【离子火花纹章】、1个【无用大棒】和1个【贝蕾亚】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_IonicSparkCrown",
+      "ZhName": "离子火花之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_IonicSparkCrown.png",
+      "Desc": "获得1个【离子火花纹章】、1个【负极斗篷】和1个【伊莉丝】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_IonicSparkPrismaticTour",
+      "ZhName": "棱彩巡演：离子火花",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_IonicSparkPrismaticTour.png",
+      "Desc": "获得【离子火花】棱彩任务、3个【离子火花】弈子、1个【幸运装备宝箱】和7金币。 在激活【(7)离子火花】的情况下，在10个回合内收集专辑签名，然后登场【(10)离子火花】！",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_IonicSparkPrismaticTourPlus",
+      "ZhName": "棱彩巡演：离子火花+",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_IonicSparkPrismaticTourPlus.png",
+      "Desc": "获得【离子火花】棱彩任务、3个【离子火花】弈子、2件基础装备和10金币。 在激活【(7)离子火花】的情况下，在10个回合内收集专辑签名，然后登场【(10)离子火花】！",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_JazzCirclet",
+      "ZhName": "爵士乐之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_JazzCirclet.png",
+      "Desc": "获得1个【爵士乐纹章】、1个【反曲之弓】和1个【巴德】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_JazzCrown",
+      "ZhName": "爵士乐之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_JazzCrown.png",
+      "Desc": "获得1个【爵士乐纹章】、1个【振奋盔甲】和1个【加里奥】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_KDACirclet",
+      "ZhName": "K/DA之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_KDACirclet.png",
+      "Desc": "获得1个【K/DA纹章】、1个【无用大棒】和1个【卡莎】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_KDACrown",
+      "ZhName": "K/DA之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_KDACrown.png",
+      "Desc": "获得1个【K/DA纹章】、1个【无用大棒】和1个【妮蔻】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_KDAPrismaticTour",
+      "ZhName": "棱彩巡演：K/DA",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_KDAPrismaticTour.png",
+      "Desc": "获得【K/DA】棱彩任务、3个【K/DA】弈子、2个【微型英雄复制器】、1个【次级英雄复制器】和10金币。 【K/DA】的弈子总星级达到21！",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_KDAPrismaticTourPlus",
+      "ZhName": "棱彩巡演：K/DA+",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_KDAPrismaticTourPlus.png",
+      "Desc": "获得【K/DA】棱彩任务、3个【K/DA】弈子、1个【微型英雄复制器】、1个【次级英雄复制器】和6次免费刷新。 【K/DA】的弈子总星级达到21 ！",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_MosherCirclet",
+      "ZhName": "舞者之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_MosherCirclet.png",
+      "Desc": "获得1个【舞者纹章】、1个【锁子甲】和1个【贝蕾亚】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_MosherCrown",
+      "ZhName": "舞者之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_MosherCrown.png",
+      "Desc": "获得1个【舞者纹章】、1个【泰坦的坚决】和1个【卡蜜尔】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_OceanSongCirclet",
+      "ZhName": "海之歌之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_OceanSongCirclet.png",
+      "Desc": "获得1个【海之歌纹章】、1个【拳套】和1个【辛德拉】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_OceanSongCrown",
+      "ZhName": "海之歌之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_OceanSongCrown.png",
+      "Desc": "获得1个【海之歌纹章】、1个【蓝霸符】和1个【辛德拉】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_PentakillCirclet",
+      "ZhName": "五杀乐队之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_PentakillCirclet.png",
+      "Desc": "获得1个【五杀乐队纹章】、1个【负极斗篷】和1个【佛耶戈】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_PentakillCrown",
+      "ZhName": "五杀乐队之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_PentakillCrown.png",
+      "Desc": "获得1个【五杀乐队纹章】、1个【反曲之弓】和1个【纳尔】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_PentakillPrismaticTour",
+      "ZhName": "棱彩巡演：五杀乐队",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_PentakillPrismaticTour.png",
+      "Desc": "获得【五杀乐队】棱彩任务、3个【五杀乐队】弈子、1个【幸运装备宝箱】和7金币。 在激活【(7)五杀乐队】的情况下，让【光明使者】拿到多杀并到达10级！",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_PentakillPrismaticTourPlus",
+      "ZhName": "棱彩巡演：五杀乐队+",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_PentakillPrismaticTourPlus.png",
+      "Desc": "获得【五杀乐队】棱彩任务、3个【五杀乐队】弈子、2件基础装备和10金币。 在激活【(7)五杀乐队】的情况下，让【光明使者】拿到多杀并到达10级！",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_PyramidScheme",
+      "ZhName": "金字塔骗局",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_PyramidScheme.png",
+      "Desc": "与尚未加入金字塔骗局的玩家战斗后，从他们身上偷取3金币，并给予他们该强化符文的弱化版本。 回合开始时：每有1个加入金字塔骗局的玩家，就会获得1金币；如果所有玩家都已加入金字塔骗局，则获得10金币",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_RareCollection",
+      "ZhName": "稀有珍藏",
+      "Tier": "gold",
+      "IconFile": "DA_19_RareCollection.png",
+      "Desc": "你的棋盘上每有1个不同的可解锁弈子，你的队伍就会获得40生命值和3%攻击速度。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_RenegadeCirclet",
+      "ZhName": "非主流之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_RenegadeCirclet.png",
+      "Desc": "获得1个【非主流纹章】、1个【拳套】和1个2星【奇亚娜】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_RenegadeCrown",
+      "ZhName": "非主流之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_RenegadeCrown.png",
+      "Desc": "获得1个【非主流纹章】、1个【正义之手】和1个【奇亚娜】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_SwiftstrikerCirclet",
+      "ZhName": "迅击鼓手之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_SwiftstrikerCirclet.png",
+      "Desc": "获得1个【迅击鼓手纹章】、1个【反曲之弓】和1个【巴德】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_SwiftstrikerCrown",
+      "ZhName": "迅击鼓手之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_SwiftstrikerCrown.png",
+      "Desc": "获得1个【迅击鼓手纹章】、1个【灭世者的死亡之帽】和1个【巴德】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_TrueDamageCirclet",
+      "ZhName": "真实伤害之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_TrueDamageCirclet.png",
+      "Desc": "获得1个【真实伤害纹章】、1个【巨人腰带】和1个【艾克】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_TrueDamageCrown",
+      "ZhName": "真实伤害之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_TrueDamageCrown.png",
+      "Desc": "获得1个【真实伤害纹章】、1个【无尽之刃】和1个【赛娜】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_TrueDamagePrismaticTour",
+      "ZhName": "棱彩巡演：真实伤害",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_TrueDamagePrismaticTour.png",
+      "Desc": "获得【真实伤害】棱彩任务、3个【真实伤害】弈子、3件基础装备和2金币。 在激活【(5)真实伤害】的情况下，完成正确的胜负序列！",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_VirtuososCirclet",
+      "ZhName": "古典乐之环",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_VirtuososCirclet.png",
+      "Desc": "获得1个【古典乐纹章】、1个【女神之泪】和1个2星【烈娜塔】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_19_VirtuososCrown",
+      "ZhName": "古典乐之冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_19_VirtuososCrown.png",
+      "Desc": "获得1个【古典乐纹章】、1个【石像鬼石板甲】和1个【内瑟斯】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_AdvancedLoan",
+      "ZhName": "高级贷款",
+      "Tier": "gold",
+      "IconFile": "DA_AdvancedLoan.png",
+      "Desc": "获得24金币。你的下一个强化符文阶位降低一级。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_AdvancedLoanPlus",
+      "ZhName": "高级贷款+",
+      "Tier": "gold",
+      "IconFile": "DA_AdvancedLoanPlus.png",
+      "Desc": "获得33金币。你的下一个强化符文阶位降低一阶。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_AllThatShimmers",
+      "ZhName": "闪若金鳞",
+      "Tier": "gold",
+      "IconFile": "DA_AllThatShimmers.png",
+      "Desc": "选择一个生成金币的神器。获得1个【装备拆卸器】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_AllThatShimmers+",
+      "ZhName": "闪若金鳞+",
+      "Tier": "gold",
+      "IconFile": "DA_AllThatShimmers_.png",
+      "Desc": "选择一个生成金币的神器。获得1个【装备拆卸器】和4金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Annie19_HeroAugment",
+      "ZhName": "举高点，提伯斯！我看不到舞台",
+      "Tier": "gold",
+      "IconFile": "DA_Annie19_HeroAugment.png",
+      "Desc": "获得1个【安妮】并解锁【提伯斯】。你最强大的那个【安妮】成为一个魔法术师，在战斗开始时会跳到你最强大的那个【提伯斯】身上。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ArcaneViktory",
+      "ZhName": "双城赢家",
+      "Tier": "gold",
+      "IconFile": "DA_ArcaneViktory.png",
+      "Desc": "在战斗开始8秒后，晕眩所有敌方弈子1.5秒。在战斗18秒后，重复该效果。 2024云顶之弈澳门公开赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ArmedAndGenerous",
+      "ZhName": "悬枪济世",
+      "Tier": "gold",
+      "IconFile": "DA_ArmedAndGenerous.png",
+      "Desc": "获得1个【海克斯科技枪刃】。你的【海克斯科技枪刃】现在治疗友军时会以75%效能治疗第二个目标。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ArmorStand",
+      "ZhName": "盔甲架",
+      "Tier": "gold",
+      "IconFile": "DA_ArmorStand.png",
+      "Desc": "获得1个【训练假人】，其携带着1个总能刷新出坦克装备的【窃贼手套】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Ascension",
+      "ZhName": "飞升",
+      "Tier": "gold",
+      "IconFile": "DA_Ascension.png",
+      "Desc": "在战斗开始12秒后，你的弈子们会获得35%伤害增幅。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Augment19_Heartsteel_BigSolo",
+      "ZhName": "一枝独秀",
+      "Tier": "gold",
+      "IconFile": "DA_Augment19_Heartsteel_BigSolo.png",
+      "Desc": "你【心之钢】的【本命】额外获得150%所有已激活的【心之钢】加成。提供1个【瑟提】、1个【凯隐】和1个【伊泽瑞尔】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Augment19_Heartsteel_SmallSquad",
+      "ZhName": "小分队",
+      "Tier": "gold",
+      "IconFile": "DA_Augment19_Heartsteel_SmallSquad.png",
+      "Desc": "当你登场3个或更少的【心之钢】弈子时，将其加成提升125%。获得1个【瑟提】和1个【伊泽瑞尔】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Augment19_Manager_ManagementTrack",
+      "ZhName": "生涯规划",
+      "Tier": "prismatic",
+      "IconFile": "DA_Augment19_Manager_ManagementTrack.png",
+      "Desc": "获得1个【经纪人纹章】和1个【蕾欧娜】。每当弈子从【经纪人】处获得加成时，你都有50%几率获得1金币。 从【经纪人】羁绊中收集到35金币后，获得1个【蒙多医生】和1个【狂徒铠甲】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Augment19_Manager_ManagementTrackPlus",
+      "ZhName": "生涯规划+",
+      "Tier": "prismatic",
+      "IconFile": "DA_Augment19_Manager_ManagementTrackPlus.png",
+      "Desc": "获得1个【经纪人纹章】和1个【蕾欧娜】。每当弈子从【经纪人】处获得加成时，你都有50%几率获得1金币。 从【经纪人】羁绊中收集到25金币后，获得1个【蒙多医生】和1个【狂徒铠甲】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Augment19_Manager_StakeholderMeeting",
+      "ZhName": "股东大会",
+      "Tier": "gold",
+      "IconFile": "DA_Augment19_Manager_StakeholderMeeting.png",
+      "Desc": "获得2个额外的【经纪人格】。位于【经纪人格】内的【经纪人】获得10%最大生命值和额外的50%格子加成。在4个回合后，获得1个【蕾欧娜】和2个【天才】弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Augment19_Manager_StakeholderMeetingLate",
+      "ZhName": "股东大会+",
+      "Tier": "gold",
+      "IconFile": "DA_Augment19_Manager_StakeholderMeetingLate.png",
+      "Desc": "获得2个额外的【经纪人格】。位于【经纪人格】内的【经纪人】获得10%最大生命值和额外的50%格子加成。获得1个【蕾欧娜】和2个【天才】弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_AugmentedPower",
+      "ZhName": "强化之能量",
+      "Tier": "silver",
+      "IconFile": "DA_AugmentedPower.png",
+      "Desc": "你的下一个强化符文级别提高一级。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BacklineBlueprint",
+      "ZhName": "后排蓝图",
+      "Tier": "gold",
+      "IconFile": "DA_BacklineBlueprint.png",
+      "Desc": "获得一名3费非坦克弈子，以及一个与其最后列出羁绊相匹配的纹章。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BackupBows",
+      "ZhName": "战时补给：反曲之弓",
+      "Tier": "silver",
+      "IconFile": "DA_BackupBows.png",
+      "Desc": "获得1个【反曲之弓】。在你的弈子们攻击1000次后，额外获得2个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BandOfThieves",
+      "ZhName": "窃贼帮派",
+      "Tier": "silver",
+      "IconFile": "DA_BandOfThieves.png",
+      "Desc": "获得1个【窃贼手套】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BandOfThievesII",
+      "ZhName": "窃贼帮派 II",
+      "Tier": "prismatic",
+      "IconFile": "DA_BandOfThievesII.png",
+      "Desc": "获得2个【窃贼手套】。在5场玩家对战回合后，获得另一个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BandOfThievesIIPlus",
+      "ZhName": "窃贼帮派 II+",
+      "Tier": "prismatic",
+      "IconFile": "DA_BandOfThievesIIPlus.png",
+      "Desc": "获得2个【窃贼手套】。在5场玩家对战回合后，获得另一个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BandOfThievesIIPlusPlus",
+      "ZhName": "窃贼帮派 II++",
+      "Tier": "prismatic",
+      "IconFile": "DA_BandOfThievesIIPlusPlus.png",
+      "Desc": "获得2个【窃贼手套】。在3场玩家对战回合后，获得另一个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BaronsLair",
+      "ZhName": "男爵幻域",
+      "Tier": "prismatic",
+      "IconFile": "DA_BaronsLair.png",
+      "Desc": "获得1件随机【坦克】装备。在战斗开始8秒后，你的队伍每秒获得4%额外物理加成和法术加成，持续至战斗结束。 2025云顶之弈巴黎公开赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BattleOfTheBands",
+      "ZhName": "乐队之战",
+      "Tier": "gold",
+      "IconFile": "DA_BattleOfTheBands.png",
+      "Desc": "如果你拥有2及以上的已激活乐队，你的队伍获得18%物理加成和法术加成。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BeltOverflow",
+      "ZhName": "腰带溢流",
+      "Tier": "prismatic",
+      "IconFile": "DA_BeltOverflow.png",
+      "Desc": "获得4个【巨人腰带】。你的【巨人腰带】提供+85额外生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BeltSmith1",
+      "ZhName": "带之工匠",
+      "Tier": "silver",
+      "IconFile": "DA_BeltSmith1.png",
+      "Desc": "获得1件由【巨人腰带】合成的随机成装。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BeltSmith2",
+      "ZhName": "带之工匠 II",
+      "Tier": "gold",
+      "IconFile": "DA_BeltSmith2.png",
+      "Desc": "立刻获得1件由【巨人腰带】合成的随机成装，并在1个回合后再获得1件。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BirthdayPresent",
+      "ZhName": "生日礼物",
+      "Tier": "prismatic",
+      "IconFile": "DA_BirthdayPresent.png",
+      "Desc": "在你每次升级时获得1个2星弈子和1金币。这个弈子的费用位阶是你的等级减4(最大值：5费)。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BirthdayReunion",
+      "ZhName": "生日聚会",
+      "Tier": "gold",
+      "IconFile": "DA_BirthdayReunion.png",
+      "Desc": "获得1个随机2星2费弈子。在6级时，获得1件随机基础装备。在9级时，获得1个随机2星5费弈子。 2024【画中灵】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BodyguardTraining",
+      "ZhName": "利落保镖",
+      "Tier": "gold",
+      "IconFile": "DA_BodyguardTraining.png",
+      "Desc": "己方弈子们获得15护甲和魔抗，该加成会提升2x玩家等级。 2022【双城之战】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BonusGift",
+      "ZhName": "意外之礼",
+      "Tier": "gold",
+      "IconFile": "DA_BonusGift.png",
+      "Desc": "每当你开启1个战利品法球时，你有35%几率获得1个灰色战利品法球。获得1个灰色战利品法球。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BonusGiftPlus",
+      "ZhName": "意外之礼+",
+      "Tier": "gold",
+      "IconFile": "DA_BonusGiftPlus.png",
+      "Desc": "每当你开启1个战利品法球时，你有35%几率获得1个灰色战利品法球。获得2个灰色战利品法球。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BoosterBox",
+      "ZhName": "强化宝盒",
+      "Tier": "prismatic",
+      "IconFile": "DA_BoosterBox.png",
+      "Desc": "立刻以及接下来的2个阶段开始时，获得一组弈子。(保证至少一个全息弈子！)",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BoosterPack",
+      "ZhName": "扩展包",
+      "Tier": "gold",
+      "IconFile": "DA_BoosterPack.png",
+      "Desc": "获得价值12金币的随机弈子。（保证至少一个3费弈子！）",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BoosterPackPlus",
+      "ZhName": "扩展包+",
+      "Tier": "gold",
+      "IconFile": "DA_BoosterPackPlus.png",
+      "Desc": "获得价值18金币的随机弈子。（保证至少一个4费弈子！）",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BoosterPackPlusPlus",
+      "ZhName": "扩展包++",
+      "Tier": "gold",
+      "IconFile": "DA_BoosterPackPlusPlus.png",
+      "Desc": "获得价值26金币的随机弈子。（保证至少一个5费弈子！）",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BoxingLessons",
+      "ZhName": "拳击课程",
+      "Tier": "silver",
+      "IconFile": "DA_BoxingLessons.png",
+      "Desc": "战斗开始时，前排每有1个友军，你的队伍获得30生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BranchingOut",
+      "ZhName": "节外生枝",
+      "Tier": "silver",
+      "IconFile": "DA_BranchingOut.png",
+      "Desc": "获得1个随机纹章。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BranchingOutPlus",
+      "ZhName": "节外生枝+",
+      "Tier": "silver",
+      "IconFile": "DA_BranchingOutPlus.png",
+      "Desc": "获得1个随机纹章和1个【装备重铸器】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BuildABud",
+      "ZhName": "来个好伙计",
+      "Tier": "prismatic",
+      "IconFile": "DA_BuildABud.png",
+      "Desc": "获得1个随机3星1费英雄。获得9金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BundleOShroomsGold",
+      "ZhName": "蘑菇大礼包 II",
+      "Tier": "gold",
+      "IconFile": "DA_BundleOShroomsGold.png",
+      "Desc": "获得11个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。 蘑菇有小概率变成巨型蘑菇，提供双倍战利品。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BundleOShroomsSilver",
+      "ZhName": "蘑菇大礼包",
+      "Tier": "silver",
+      "IconFile": "DA_BundleOShroomsSilver.png",
+      "Desc": "获得6个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。 蘑菇有小概率变成巨型蘑菇，提供双倍战利品。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_BuriedTreasuresIII",
+      "ZhName": "珍藏财宝 III",
+      "Tier": "prismatic",
+      "IconFile": "DA_BuriedTreasuresIII.png",
+      "Desc": "立刻以及接下来的6个回合开始时，获得1件随机基础装备。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CalculatedLoss",
+      "ZhName": "存心失利",
+      "Tier": "gold",
+      "IconFile": "DA_CalculatedLoss.png",
+      "Desc": "在你输掉战斗之后，获得2金币和1次免费的商店刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CallToChaos",
+      "ZhName": "混沌召唤",
+      "Tier": "prismatic",
+      "IconFile": "DA_CallToChaos.png",
+      "Desc": "获得1个强大的随机奖励。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CalledShot",
+      "ZhName": "进攻宣告",
+      "Tier": "silver",
+      "IconFile": "DA_CalledShot.png",
+      "Desc": "将你的连胜数设为+4。获得4金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CapitalGainsI",
+      "ZhName": "资本利得",
+      "Tier": "silver",
+      "IconFile": "DA_CapitalGainsI.png",
+      "Desc": "储存相当于你获得利息的金币。在3-3回合，获得相当于你100%已储存金币的金币。立刻获得1金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CapitalGainsII",
+      "ZhName": "资本利得 II",
+      "Tier": "gold",
+      "IconFile": "DA_CapitalGainsII.png",
+      "Desc": "储存相当于你获得利息的金币。在3-3回合，获得相当于你125%已储存金币的金币。立刻获得3金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CaretakersAlly",
+      "ZhName": "游神的盟友",
+      "Tier": "silver",
+      "IconFile": "DA_CaretakersAlly.png",
+      "Desc": "立即获得1个随机2费弈子。在你每次升级时，再次获得1个相同弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CaretakersFavor",
+      "ZhName": "游神的眷顾",
+      "Tier": "gold",
+      "IconFile": "DA_CaretakersFavor.png",
+      "Desc": "在你到达5、6、7和8级时，获得1个【基础装备锻造器】。 【基础装备锻造器】提供4个选项。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CarveAPath",
+      "ZhName": "战时补给：暴风大剑",
+      "Tier": "silver",
+      "IconFile": "DA_CarveAPath.png",
+      "Desc": "获得1个【暴风大剑】。在你的弈子们造成65000物理伤害后，额外获得2个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CasterApprentice",
+      "ZhName": "法师学徒",
+      "Tier": "silver",
+      "IconFile": "DA_CasterApprentice.png",
+      "Desc": "获得1个【女神之泪】。在3个玩家对战回合后，获得1个【无用大棒】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CelestialBlessingI",
+      "ZhName": "星界赐福",
+      "Tier": "silver",
+      "IconFile": "DA_CelestialBlessingI.png",
+      "Desc": "你的队伍获得12%全能吸血。溢出的治疗量会转化为护盾，最高可达到200护盾值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CelestialBlessingII",
+      "ZhName": "星界赐福 II",
+      "Tier": "gold",
+      "IconFile": "DA_CelestialBlessingII.png",
+      "Desc": "你的队伍获得18%全能吸血。溢出的治疗量会转化为护盾，最高可达到400护盾值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CelestialBlessingIII",
+      "ZhName": "星界赐福 III",
+      "Tier": "prismatic",
+      "IconFile": "DA_CelestialBlessingIII.png",
+      "Desc": "你的队伍获得25%全能吸血。溢出的治疗量会转化为护盾，最高可达到1000护盾值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ChaliceOfPowerAugment",
+      "ZhName": "能量圣杯",
+      "Tier": "gold",
+      "IconFile": "DA_ChaliceOfPowerAugment.png",
+      "Desc": "获得1个【能量圣杯】，该装备能提供25%法术加成和1法力回复给携带者和同一排2格内的友军。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ChampDelivery",
+      "ZhName": "弈子配送",
+      "Tier": "silver",
+      "IconFile": "DA_ChampDelivery.png",
+      "Desc": "获得3个2费弈子。在6个回合后，再获得3个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ChampDeliveryPlus",
+      "ZhName": "弈子配送+",
+      "Tier": "silver",
+      "IconFile": "DA_ChampDeliveryPlus.png",
+      "Desc": "获得3个3费弈子。在6个回合后，再获得3个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ChampDeliveryPlusPlus",
+      "ZhName": "弈子配送++",
+      "Tier": "silver",
+      "IconFile": "DA_ChampDeliveryPlusPlus.png",
+      "Desc": "获得3个4费弈子。在6个回合后，再获得3个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ChampionAirdrop",
+      "ZhName": "弈子空投",
+      "Tier": "gold",
+      "IconFile": "DA_ChampionAirdrop.png",
+      "Desc": "立刻获得3个2费弈子，并在5个回合后再获得3个。每次空投后，下次空投需等待的回合数和提供的弈子数量都会增加1。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CheatCode",
+      "ZhName": "作弊码",
+      "Tier": "silver",
+      "IconFile": "DA_CheatCode.png",
+      "Desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CheatCodeGold",
+      "ZhName": "作弊码 II",
+      "Tier": "gold",
+      "IconFile": "DA_CheatCodeGold.png",
+      "Desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CheatCodePrismatic",
+      "ZhName": "作弊码 III",
+      "Tier": "prismatic",
+      "IconFile": "DA_CheatCodePrismatic.png",
+      "Desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Choreographer19_DanceParty",
+      "ZhName": "舞蹈派对",
+      "Tier": "gold",
+      "IconFile": "DA_Choreographer19_DanceParty.png",
+      "Desc": "当你赢得战斗时，每有1个存活的弈子，就会有5%几率掉落1金币。每登场1个【编舞师】，该几率还会再提升15%。获得2个【编舞师】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Classical19_CombatAugment",
+      "ZhName": "在剧院中永生",
+      "Tier": "gold",
+      "IconFile": "DA_Classical19_CombatAugment.png",
+      "Desc": "最先阵亡的3名友军会变为雕像。当雕像阵亡时，其会使邻格的敌人陷入【沉醉】4秒。获得1个【卡特琳娜】和1个【烈娜塔·戈拉斯克】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ClearMind",
+      "ZhName": "清晰头脑",
+      "Tier": "gold",
+      "IconFile": "DA_ClearMind.png",
+      "Desc": "如果在一个玩家对战回合结束时你的备战席没有任何弈子，则获得3经验。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Cloning",
+      "ZhName": "克隆",
+      "Tier": "prismatic",
+      "IconFile": "DA_Cloning.png",
+      "Desc": "每场玩家对战后，获得1个在你棋盘上随机弈子的复制体。 如果你不同的弈子少于3个，你会转而获得金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ClutteredMind",
+      "ZhName": "纷乱头脑",
+      "Tier": "gold",
+      "IconFile": "DA_ClutteredMind.png",
+      "Desc": "立即获得4个1费弈子。如果玩家对战回合结束时你的备战席已满，提供3经验。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CognitiveOverload",
+      "ZhName": "认知过载",
+      "Tier": "gold",
+      "IconFile": "DA_CognitiveOverload.png",
+      "Desc": "获得7金币、1个2星1费弈子、1个2费弈子、2个3费弈子、1经验值以及1次商店刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ComebackStory",
+      "ZhName": "绝境反击",
+      "Tier": "prismatic",
+      "IconFile": "DA_ComebackStory.png",
+      "Desc": "每损失1玩家生命值，你的队伍获得4生命值和0.4%攻击速度。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CommerceCore",
+      "ZhName": "贸易中心",
+      "Tier": "prismatic",
+      "IconFile": "DA_CommerceCore.png",
+      "Desc": "立刻获得16次免费商店刷新，并在剩余游戏时间内每回合获得3次免费商店刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ComponentQuest",
+      "ZhName": "基础装备大冒险",
+      "Tier": "prismatic",
+      "IconFile": "DA_ComponentQuest.png",
+      "Desc": "获得1件随机基础装备和1金币。下7次你赢得玩家对战回合时，获得1件不同的随机基础装备。在此之后，获得1金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ConstructACompanion",
+      "ZhName": "挑个好伙计！",
+      "Tier": "gold",
+      "IconFile": "DA_ConstructACompanion.png",
+      "Desc": "你购买的下个1费弈子变为3星。获得2金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CookingPot",
+      "ZhName": "金色炊具",
+      "Tier": "gold",
+      "IconFile": "DA_CookingPot.png",
+      "Desc": "在每回合开始时，所有携带【金锅锅】或【金铲铲】系装备的友军都会为相距最近的弈子提供70永久生命值。获得1个【金锅锅】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Corrosion",
+      "ZhName": "腐蚀",
+      "Tier": "silver",
+      "IconFile": "DA_Corrosion.png",
+      "Desc": "前两排的敌人每2秒损失3护甲和魔抗。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CraftedCrafting",
+      "ZhName": "精心打造",
+      "Tier": "silver",
+      "IconFile": "DA_CraftedCrafting.png",
+      "Desc": "每当你打造一件成装时，获得2次刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CritQuintessence",
+      "ZhName": "暴击符文",
+      "Tier": "silver",
+      "IconFile": "DA_CritQuintessence.png",
+      "Desc": "获得8金币。你的队伍获得1%暴击几率。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CritQuintessencePlus",
+      "ZhName": "暴击符文+",
+      "Tier": "silver",
+      "IconFile": "DA_CritQuintessencePlus.png",
+      "Desc": "获得14金币。你的队伍获得1%暴击几率。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CryMeARiver",
+      "ZhName": "泪流成河",
+      "Tier": "gold",
+      "IconFile": "DA_CryMeARiver.png",
+      "Desc": "获得1个【女神之泪】。你的队伍获得1法力回复。对战开始12秒后，该数值提升至3。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CursedCrown",
+      "ZhName": "诅咒冠冕",
+      "Tier": "prismatic",
+      "IconFile": "DA_CursedCrown.png",
+      "Desc": "获得+2最大队伍规模，但你在输掉一场玩家对战回合后会承受2倍的玩家伤害。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CyberneticImplants_Gold",
+      "ZhName": "源计划植入",
+      "Tier": "gold",
+      "IconFile": "DA_CyberneticImplants_Gold.png",
+      "Desc": "你的弈子们只要携带了1件装备，就会获得100生命值和15%物理加成。获得1个【暴风大剑】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_CyberneticUplink_Gold",
+      "ZhName": "源计划上行链路",
+      "Tier": "gold",
+      "IconFile": "DA_CyberneticUplink_Gold.png",
+      "Desc": "你的弈子们只要携带了1件装备，就会获得100生命值和2法力回复。获得1个【女神之泪】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_DangerousDuet",
+      "ZhName": "奇异二重奏",
+      "Tier": "silver",
+      "IconFile": "DA_DangerousDuet.png",
+      "Desc": "战斗开始时，你独立成对的友军获得3%伤害减免和5%伤害增幅。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_DangerousDuetII",
+      "ZhName": "奇异二重奏 II",
+      "Tier": "gold",
+      "IconFile": "DA_DangerousDuetII.png",
+      "Desc": "战斗开始时，你独立成对的友军获得5%伤害减免和8%伤害增幅。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_DangerousDuetIII",
+      "ZhName": "奇异二重奏 III",
+      "Tier": "prismatic",
+      "IconFile": "DA_DangerousDuetIII.png",
+      "Desc": "战斗开始时，你独立成对的友军获得8%伤害减免和14%伤害增幅。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_DeadlierBlades",
+      "ZhName": "更要命的战刃",
+      "Tier": "prismatic",
+      "IconFile": "DA_DeadlierBlades.png",
+      "Desc": "获得1个【死亡之刃】。【死亡之刃】的携带者每参与击杀一次，【死亡之刃】就会永久获得1%物理加成。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_DeadlierCaps",
+      "ZhName": "更要命的帽子",
+      "Tier": "prismatic",
+      "IconFile": "DA_DeadlierCaps.png",
+      "Desc": "获得1个【灭世者的死亡之帽】。【灭世者的死亡之帽】提供1法力回复，并且它的携带者每参与1次击杀，它就会永久获得1%法术加成。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_DemonVision19_Deathbringer",
+      "ZhName": "寄灭绝于偶像",
+      "Tier": "gold",
+      "IconFile": "DA_DemonVision19_Deathbringer.png",
+      "Desc": "【摇滚恶魔】弈子或【地狱偶像】每参与2次击杀，就会为【地狱偶像】永久提供15生命值、2%物理加成和法术加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_DemonVision19_RockAllNite",
+      "ZhName": "彻夜摇滚",
+      "Tier": "gold",
+      "IconFile": "DA_DemonVision19_RockAllNite.png",
+      "Desc": "【摇滚恶魔】弈子获得10%物理加成和法术加成。【地狱偶像】每存活2秒，他们还会再获得1%该加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_DoubleTrouble",
+      "ZhName": "好事成双",
+      "Tier": "gold",
+      "IconFile": "DA_DoubleTrouble.png",
+      "Desc": "如果你恰好登场了相同英雄的2个弈子，那么他们都会获得30%物理加成和法术加成、30护甲和魔法抗性。当你将弈子升至3星时，获得该英雄的1个2星弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Dummify",
+      "ZhName": "假人化",
+      "Tier": "silver",
+      "IconFile": "DA_Dummify.png",
+      "Desc": "失去你棋盘上和备战席的所有弈子。获得1个【训练假人】，其生命值为失去的所有弈子总生命值的60%。【训练假人】每阶段获得1150生命值。获得1个随机【非坦克】2星2费弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_DuoQueue",
+      "ZhName": "双排",
+      "Tier": "gold",
+      "IconFile": "DA_DuoQueue.png",
+      "Desc": "获得2个随机5费弈子和2件相同的随机基础装备。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_DuplicatorDeal",
+      "ZhName": "盗宗逆徒",
+      "Tier": "prismatic",
+      "IconFile": "DA_DuplicatorDeal.png",
+      "Desc": "获得3个【英雄复制器】。但你不能再将弈子升至3星。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_EarlyLearnings",
+      "ZhName": "宝宝学院",
+      "Tier": "gold",
+      "IconFile": "DA_EarlyLearnings.png",
+      "Desc": "你的队伍获得3%物理加成和法术加成。在每场玩家对战回合结束后，该加成提升1%。1费弈子们获得双倍该加成。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ElectrochargeI",
+      "ZhName": "电火花",
+      "Tier": "silver",
+      "IconFile": "DA_ElectrochargeI.png",
+      "Desc": "友军每受到4次攻击，会对附近的敌人造成25-80的(基于当前阶段)魔法伤害(1秒冷却)。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ElectrochargeII",
+      "ZhName": "电火花 II",
+      "Tier": "gold",
+      "IconFile": "DA_ElectrochargeII.png",
+      "Desc": "友军每受到4次攻击，就会对附近的敌人造成55-110(基于当前阶段)魔法伤害(1秒冷却)。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Elise19_HeroAugment",
+      "ZhName": "齿痕",
+      "Tier": "silver",
+      "IconFile": "DA_Elise19_HeroAugment.png",
+      "Desc": "获得1个【伊莉丝】。你最强大的那个【伊莉丝】成为一个魔法刺客，且可以噬咬敌人1次。她在获得击杀后，可以再次噬咬低生命值的敌人。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_EpicRolldown",
+      "ZhName": "8级D干的传说",
+      "Tier": "gold",
+      "IconFile": "DA_EpicRolldown.png",
+      "Desc": "在你到达8级时，获得20次商店刷新。 2023【符文大陆传说】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Epoch",
+      "ZhName": "新纪元",
+      "Tier": "gold",
+      "IconFile": "DA_Epoch.png",
+      "Desc": "立刻以及每阶段开始时，获得4经验值和2次免费刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_EpochPlus",
+      "ZhName": "新纪元+",
+      "Tier": "gold",
+      "IconFile": "DA_EpochPlus.png",
+      "Desc": "立刻以及每阶段开始时，获得8经验值和2次免费刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ExclusiveCustomization",
+      "ZhName": "专属定制",
+      "Tier": "gold",
+      "IconFile": "DA_ExclusiveCustomization.png",
+      "Desc": "获得1个【幸运装备宝箱】和1个【装备拆卸器】和7金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ExpectedUnexpectedness",
+      "ZhName": "意料之中的意外",
+      "Tier": "prismatic",
+      "IconFile": "DA_ExpectedUnexpectedness.png",
+      "Desc": "现在以及下2个阶段开始时，投掷3个骰子。根据总点数获得各种奖励。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Expedition",
+      "ZhName": "远征",
+      "Tier": "silver",
+      "IconFile": "DA_Expedition.png",
+      "Desc": "每回合开始时，失去备战席最右侧栏位的弈子。当你通过这种方式失去的弈子总价值达到33金币时，获得1个强力奖励。立刻获得1个3费弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ExtraBuckles",
+      "ZhName": "战时补给：巨人腰带",
+      "Tier": "silver",
+      "IconFile": "DA_ExtraBuckles.png",
+      "Desc": "获得1个【巨人腰带】。在你的弈子们承受75000伤害后，额外获得2个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_FeelingLucky",
+      "ZhName": "手气不错",
+      "Tier": "silver",
+      "IconFile": "DA_FeelingLucky.png",
+      "Desc": "获得12金币，然后抛掷1枚硬币。如果硬币正面朝上，额外获得4金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_FeelingLuckyPlus",
+      "ZhName": "手气不错+",
+      "Tier": "silver",
+      "IconFile": "DA_FeelingLuckyPlus.png",
+      "Desc": "获得18金币，然后抛掷1枚硬币。如果硬币正面朝上，额外获得6金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_FighterApprentice",
+      "ZhName": "战士学徒",
+      "Tier": "silver",
+      "IconFile": "DA_FighterApprentice.png",
+      "Desc": "获得【拳套】。在3个玩家对战回合后，获得1个【锁子甲】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_FighterFlight",
+      "ZhName": "战斗机编队",
+      "Tier": "silver",
+      "IconFile": "DA_FighterFlight.png",
+      "Desc": "你的战士和刺客移动得更快，并获得10%攻击速度。当生命值低于50%时，这些加成翻倍。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_FighterFlightII",
+      "ZhName": "战斗机编队 II",
+      "Tier": "gold",
+      "IconFile": "DA_FighterFlightII.png",
+      "Desc": "你的战士和刺客移动得更快，并获得18%攻击速度。当生命值低于50%时，这些加成翻倍。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_FindYourCenter",
+      "ZhName": "C位的觉悟",
+      "Tier": "silver",
+      "IconFile": "DA_FindYourCenter.png",
+      "Desc": "在战斗开始时处在前排中心的那个己方弈子获得15%伤害增幅和25%最大生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Flexible",
+      "ZhName": "灵活",
+      "Tier": "prismatic",
+      "IconFile": "DA_Flexible.png",
+      "Desc": "获得1个随机纹章。在每个阶段开始时，获得1个随机纹章。你的队伍每携带一个纹章，就会获得18生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_FlowingTears",
+      "ZhName": "战时补给：女神之泪",
+      "Tier": "silver",
+      "IconFile": "DA_FlowingTears.png",
+      "Desc": "获得1个【女神之泪】。在你的弈子们消耗7000法力值后，额外获得2个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_FocusedFire",
+      "ZhName": "集中火力",
+      "Tier": "silver",
+      "IconFile": "DA_FocusedFire.png",
+      "Desc": "你的队伍获得10%物理加成。每5秒，他们额外获得4%。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ForgeAFriend",
+      "ZhName": "锻造挚友",
+      "Tier": "silver",
+      "IconFile": "DA_ForgeAFriend.png",
+      "Desc": "你购买的下个1费弈子变为3星。获得5金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ForgedInStrength",
+      "ZhName": "神力天铸",
+      "Tier": "prismatic",
+      "IconFile": "DA_ForgedInStrength.png",
+      "Desc": "获得1件随机神器。当你降至35生命值时，额外获得1件随机神器、1件随机成装，以及3件随机基础装备。 2023【强音争霸】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_FourFourTime",
+      "ZhName": "四分之四拍",
+      "Tier": "silver",
+      "IconFile": "DA_FourFourTime.png",
+      "Desc": "立刻获得4金币、4玩家生命值和4次刷新，并在4个回合后获得1个随机4费弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_FrontlineFoundation",
+      "ZhName": "前线地基",
+      "Tier": "gold",
+      "IconFile": "DA_FrontlineFoundation.png",
+      "Desc": "获得1个2星1费坦克弈子，以及一个与其职业相匹配的纹章。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_FutureFocused",
+      "ZhName": "高瞻远瞩",
+      "Tier": "silver",
+      "IconFile": "DA_FutureFocused.png",
+      "Desc": "你失去20玩家生命值，但在5个玩家对战回合后，获得3个4费弈子和5金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GainGold",
+      "ZhName": "获得21金币",
+      "Tier": "gold",
+      "IconFile": "DA_GainGold.png",
+      "Desc": "获得21金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GainGoldPlus",
+      "ZhName": "获得28金币",
+      "Tier": "gold",
+      "IconFile": "DA_GainGoldPlus.png",
+      "Desc": "获得28金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_KnowledgeDownloadII",
+      "ZhName": "知识下载 II",
+      "Tier": "gold",
+      "IconFile": "DA_KnowledgeDownloadII.png",
+      "Desc": "获得30经验值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GiantAndMighty",
+      "ZhName": "大而有力",
+      "Tier": "prismatic",
+      "IconFile": "DA_GiantAndMighty.png",
+      "Desc": "己方队伍体型变大，获得225生命值和10%最大生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GildedSteel",
+      "ZhName": "镀金钢铁",
+      "Tier": "gold",
+      "IconFile": "DA_GildedSteel.png",
+      "Desc": "获得2个5费弈子。如果你登场了至少一个5费弈子，你的1至4费弈子们获得8%伤害减免。 2025【天下无双格斗大赛】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GlassCannon_Gold",
+      "ZhName": "玻璃大炮 II",
+      "Tier": "gold",
+      "IconFile": "DA_GlassCannon_Gold.png",
+      "Desc": "在后排开始战斗的弈子，在战斗开始时的生命值为80%，但会获得25%伤害增幅。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GlassCannon_Silver",
+      "ZhName": "玻璃大炮",
+      "Tier": "silver",
+      "IconFile": "DA_GlassCannon_Silver.png",
+      "Desc": "在后排开始战斗的弈子，在战斗开始时的生命值为80%，但会获得16%伤害增幅。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Glitterbomb19_RerollExe",
+      "ZhName": "刷新.exe",
+      "Tier": "gold",
+      "IconFile": "DA_Glitterbomb19_RerollExe.png",
+      "Desc": "每阶段开始时(以及当前阶段)，获得2次免费刷新，你每拥有250来自【高能流行】的【热度】，还会再获得1次。获得1个2星【吉格斯】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GoldDestiny",
+      "ZhName": "黄金命运",
+      "Tier": "gold",
+      "IconFile": "DA_GoldDestiny.png",
+      "Desc": "获得1个随机黄金阶强化符文和3金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GoldDestinyPlus",
+      "ZhName": "黄金命运+",
+      "Tier": "gold",
+      "IconFile": "DA_GoldDestinyPlus.png",
+      "Desc": "获得1个随机黄金阶强化符文和5金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GoldenEgg",
+      "ZhName": "金蛋",
+      "Tier": "prismatic",
+      "IconFile": "DA_GoldenEgg.png",
+      "Desc": "获得1个大金蛋，需要11个回合来孵化，在孵化时提供大量战利品。赢得玩家对战回合会使孵化倒计时加快1个额外回合。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GoldenGamble",
+      "ZhName": "黄金赌约",
+      "Tier": "prismatic",
+      "IconFile": "DA_GoldenGamble.png",
+      "Desc": "获得2金币，并抛掷1枚硬币。如果硬币正面朝上，获得1个【光明版幸运装备宝箱】。如果硬币反面朝上，获得2个【成装锻造器】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GoldenGamblePlus",
+      "ZhName": "黄金赌约+",
+      "Tier": "prismatic",
+      "IconFile": "DA_GoldenGamblePlus.png",
+      "Desc": "获得3金币，并抛掷1枚硬币。如果硬币正面朝上，获得1个【光明版幸运装备宝箱】。如果硬币反面朝上，获得2个【成装锻造器】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GoldenGamblePlusPlus",
+      "ZhName": "黄金赌约++",
+      "Tier": "prismatic",
+      "IconFile": "DA_GoldenGamblePlusPlus.png",
+      "Desc": "获得6金币，并抛掷1枚硬币。如果硬币正面朝上，获得1个【光明版幸运装备宝箱】。如果硬币反面朝上，获得2个【成装锻造器】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GoodFOURtune",
+      "ZhName": "四喜临门",
+      "Tier": "gold",
+      "IconFile": "DA_GoodFOURtune.png",
+      "Desc": "开启一个由2星4费弈子组成的商店。你只能购买其中一个。获得16金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GoodForSomethingI",
+      "ZhName": "有用之材",
+      "Tier": "silver",
+      "IconFile": "DA_GoodForSomethingI.png",
+      "Desc": "未携带装备的弈子们在阵亡时有45%几率掉落1金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GroupHugI",
+      "ZhName": "拥抱",
+      "Tier": "silver",
+      "IconFile": "DA_GroupHugI.png",
+      "Desc": "战斗开始时：友军为其他邻格友军提供7护甲和魔法抗性。此效果可叠加。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_GroupHugII",
+      "ZhName": "拥抱 II",
+      "Tier": "gold",
+      "IconFile": "DA_GroupHugII.png",
+      "Desc": "战斗开始时：友军为其他邻格友军提供10护甲和魔法抗性。此效果可叠加。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_HardBargain",
+      "ZhName": "砍价高手",
+      "Tier": "gold",
+      "IconFile": "DA_HardBargain.png",
+      "Desc": "你无法选择你的选秀奖励。每次选秀回合获得额外的6玩家生命值和8金币。 若你没有选择选秀奖励，你会获得一个未被选择的弈子和其携带的装备。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_HealingOrbsI",
+      "ZhName": "治疗法球",
+      "Tier": "silver",
+      "IconFile": "DA_HealingOrbsI.png",
+      "Desc": "当1名敌人阵亡时，1名附近的友军治疗250生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_HealingOrbsII",
+      "ZhName": "治疗法球 II",
+      "Tier": "gold",
+      "IconFile": "DA_HealingOrbsII.png",
+      "Desc": "当1名敌人阵亡时，1名附近的友军治疗575生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_HeartOfSteel",
+      "ZhName": "心之钢",
+      "Tier": "gold",
+      "IconFile": "DA_HeartOfSteel.png",
+      "Desc": "获得1个【坚定之心】。【坚定之心】的携带者每存活10秒，【坚定之心】就会额外获得18永久最大生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Heavenscale19_TheImmortalJourney",
+      "ZhName": "我欲成仙",
+      "Tier": "prismatic",
+      "IconFile": "DA_Heavenscale19_TheImmortalJourney.png",
+      "Desc": "获得1个【霞】、1个【朔极之矛】和10金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_HedgeFund",
+      "ZhName": "对冲基金",
+      "Tier": "prismatic",
+      "IconFile": "DA_HedgeFund.png",
+      "Desc": "获得22金币。你的最大利息提升至10金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_HeroicGrabBag",
+      "ZhName": "英勇福袋",
+      "Tier": "gold",
+      "IconFile": "DA_HeroicGrabBag.png",
+      "Desc": "获得2个【次级英雄复制器】。获得6金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_HeroicGrabBagPlus",
+      "ZhName": "英勇福袋+",
+      "Tier": "gold",
+      "IconFile": "DA_HeroicGrabBagPlus.png",
+      "Desc": "获得2个【次级英雄复制器】。获得8金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_HeroicGrabBagPlusPlus",
+      "ZhName": "英勇福袋++",
+      "Tier": "gold",
+      "IconFile": "DA_HeroicGrabBagPlusPlus.png",
+      "Desc": "获得2个【次级英雄复制器】。获得14金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_HoldTheLine",
+      "ZhName": "坚守防线",
+      "Tier": "prismatic",
+      "IconFile": "DA_HoldTheLine.png",
+      "Desc": "战斗开始时，你的前排每有1名友军，后2排的友军就会获得11%法术加成和11%物理加成。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Hustler",
+      "ZhName": "花到上头",
+      "Tier": "gold",
+      "IconFile": "DA_Hustler.png",
+      "Desc": "你不再获得利息，但会在每个玩家对战回合开始时获得3金币。立刻获得3金币。 利息是你每储存 10金币时获得的额外金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_InfinityProtection",
+      "ZhName": "三相庇护",
+      "Tier": "gold",
+      "IconFile": "DA_InfinityProtection.png",
+      "Desc": "立刻获得5金币。在3-7回合，获得1个【三相之力】。【三相之力】为同一排的友军提供相当于15%生命值的护盾值。 2023【怪兽来袭】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_InvestedPlus",
+      "ZhName": "投资+",
+      "Tier": "prismatic",
+      "IconFile": "DA_InvestedPlus.png",
+      "Desc": "获得26金币。在每个回合开始时，超过50金币后，每拥有10金币就会获得1次商店刷新(最多80金币)。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_InvestedPlusPlus",
+      "ZhName": "投资++",
+      "Tier": "prismatic",
+      "IconFile": "DA_InvestedPlusPlus.png",
+      "Desc": "获得45金币。在每个回合开始时，超过50金币后，每拥有10金币就会获得1次商店刷新(最多80金币)。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_InvestmentStrategy",
+      "ZhName": "投资策略 II",
+      "Tier": "prismatic",
+      "IconFile": "DA_InvestmentStrategy.png",
+      "Desc": "你每获得1利息，你的弈子们获得10永久最大生命值。你的最大利息增加2。立刻获得6金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_InvestmentStrategyI",
+      "ZhName": "投资策略",
+      "Tier": "gold",
+      "IconFile": "DA_InvestmentStrategyI.png",
+      "Desc": "你每获得1利息，你的弈子们获得8永久最大生命值。立刻获得3金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_IonicSpark19_ForeverBurningBrighter",
+      "ZhName": "各绽异彩，光芒万丈",
+      "Tier": "gold",
+      "IconFile": "DA_IonicSpark19_ForeverBurningBrighter.png",
+      "Desc": "你的【离子火花】弈子获得5%物理加成和法术加成，每收到粉丝们赠送的50份【礼物】，该加成就会永久提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_IonicSpark19_LightUpTheSky",
+      "ZhName": "夜空正被点亮",
+      "Tier": "gold",
+      "IconFile": "DA_IonicSpark19_LightUpTheSky.png",
+      "Desc": "每3秒，生命值最高的3个敌人会受到相当于5%最大生命值的魔法伤害。你每登场1个【离子火花】弈子，该伤害还会再提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_IonicSpark19_OurHeartsAligned",
+      "ZhName": "声浪高涨，心跳合拍",
+      "Tier": "gold",
+      "IconFile": "DA_IonicSpark19_OurHeartsAligned.png",
+      "Desc": "【离子火花】弈子每合计消耗650法力值，所有【离子火花】弈子就会获得持续6秒的相当于10%最大生命值的护盾值。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_IronAssets",
+      "ZhName": "黑铁资产",
+      "Tier": "silver",
+      "IconFile": "DA_IronAssets.png",
+      "Desc": "获得1个【基础装备锻造器】和3金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ItemGrabBag",
+      "ZhName": "装备百宝袋",
+      "Tier": "silver",
+      "IconFile": "DA_ItemGrabBag.png",
+      "Desc": "提供1件随机成装。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ItsMeBaby",
+      "ZhName": "是我，宝贝！",
+      "Tier": "gold",
+      "IconFile": "DA_ItsMeBaby.png",
+      "Desc": "棋盘的右下角出现1个【冠军格】。在其中的弈子获得15%伤害增幅和15%攻击速度，并且其每参与5次击杀就会掉落1金币。 2026【英雄联盟传奇】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Jazz19_DigOnThis",
+      "ZhName": "洗耳恭听",
+      "Tier": "gold",
+      "IconFile": "DA_Jazz19_DigOnThis.png",
+      "Desc": "你的【爵士乐】弈子从【爵士乐】羁绊中获得的生命值和伤害增幅提升150%。获得1个【卢锡安】和1个【加里奥】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_KDA19_RunningWild",
+      "ZhName": "叫嚣着狂乱的极致",
+      "Tier": "gold",
+      "IconFile": "DA_KDA19_RunningWild.png",
+      "Desc": "战斗开始时，你最强大的2个且身上的装备件数未达到3的【K/DA】弈子获得1件临时的推荐装备和30生命值。获得1个【妮蔻】和1个【莉莉娅】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_KDA19_StarPower",
+      "ZhName": "巨星能量",
+      "Tier": "gold",
+      "IconFile": "DA_KDA19_StarPower.png",
+      "Desc": "当你将1个【K/DA】弈子升至2星时，免费获得1个【K/DA】弈子。获得1个【莉莉娅】和1个【妮蔻】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Kennen19_HeroAugment",
+      "ZhName": "他是电 他是光",
+      "Tier": "silver",
+      "IconFile": "DA_Kennen19_HeroAugment.png",
+      "Desc": "获得1个【凯南】。你最强大的那个【凯南】成为一个魔法刺客。他在获得击杀后，会永久增加其技能的真实伤害。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_KickStart",
+      "ZhName": "博弈开启",
+      "Tier": "silver",
+      "IconFile": "DA_KickStart.png",
+      "Desc": "获得1个随机2星2费弈子和1金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Kingslayer",
+      "ZhName": "弑君突刺",
+      "Tier": "silver",
+      "IconFile": "DA_Kingslayer.png",
+      "Desc": "在赢下玩家对战回合后，获得1金币。如果这位玩家之前的生命值多于你的生命值，则转而获得6金币。获得1金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_KnowledgeDownload",
+      "ZhName": "知识下载",
+      "Tier": "silver",
+      "IconFile": "DA_KnowledgeDownload.png",
+      "Desc": "获得20经验值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_LateGameScaling",
+      "ZhName": "后期收益",
+      "Tier": "gold",
+      "IconFile": "DA_LateGameScaling.png",
+      "Desc": "每个玩家战斗回合开始时，获得2经验值。你的5费弈子获得12%生命值和12%攻击速度。 2025【赛博之城】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_LateGameSpecialist",
+      "ZhName": "后期专家",
+      "Tier": "silver",
+      "IconFile": "DA_LateGameSpecialist.png",
+      "Desc": "在你到达9级时，提供27金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_LatentForge",
+      "ZhName": "休眠锻炉",
+      "Tier": "silver",
+      "IconFile": "DA_LatentForge.png",
+      "Desc": "在8场玩家对战后，获得1个【神器锻造器】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_LegionOfThrees",
+      "ZhName": "三幻神",
+      "Tier": "gold",
+      "IconFile": "DA_LegionOfThrees.png",
+      "Desc": "获得1个随机纹章。你的3费弈子们和携带着纹章的友军获得150生命值和12%攻击速度。 2021【光明与黑暗】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_LevelUp",
+      "ZhName": "升级咯！",
+      "Tier": "prismatic",
+      "IconFile": "DA_LevelUp.png",
+      "Desc": "在你购买经验值时，获得额外2经验值。立刻获得10经验值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Lillia19_HeroAugment",
+      "ZhName": "我又蹦又唱",
+      "Tier": "silver",
+      "IconFile": "DA_Lillia19_HeroAugment.png",
+      "Desc": "获得1个【莉莉娅】。你最强大的那个【莉莉娅】成为一个魔法战士，围绕着棋盘蹦蹦跳跳，并造成可叠加的持续魔法伤害。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_LivingForge",
+      "ZhName": "活体锻炉",
+      "Tier": "prismatic",
+      "IconFile": "DA_LivingForge.png",
+      "Desc": "立刻以及每10场玩家对战回合后，获得1个【神器锻造器】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_LuckyGloves",
+      "ZhName": "幸运手套",
+      "Tier": "prismatic",
+      "IconFile": "DA_LuckyGloves.png",
+      "Desc": "【窃贼手套】总会为你的弈子们提供理想的装备。获得2个【拳套】和4金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_LuckyGlovesPlus",
+      "ZhName": "幸运手套+",
+      "Tier": "prismatic",
+      "IconFile": "DA_LuckyGlovesPlus.png",
+      "Desc": "【窃贼手套】总会为你的弈子们提供理想的装备。立刻获得2个【拳套】，然后在4场玩家对战后获得另一个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_LuxurySubscription",
+      "ZhName": "奢侈品订购",
+      "Tier": "prismatic",
+      "IconFile": "DA_LuxurySubscription.png",
+      "Desc": "获得1个包裹，包含1个5费弈子、1个2星1费弈子和5金币。 在接下来的2个阶段开始时，再次获得该包裹。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_MadScience",
+      "ZhName": "科学狂人",
+      "Tier": "prismatic",
+      "IconFile": "DA_MadScience.png",
+      "Desc": "每名友军会随机变得更大或更小。 变大的单位获得12%最大生命值、20%物理加成和法术加成。变小的单位获得11%伤害减免和20%攻击速度",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_MagicRoll",
+      "ZhName": "魔法投掷",
+      "Tier": "gold",
+      "IconFile": "DA_MagicRoll.png",
+      "Desc": "投掷3个骰子，基于总点数获得奖励。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_MakeshiftArmorI",
+      "ZhName": "应急护甲",
+      "Tier": "silver",
+      "IconFile": "DA_MakeshiftArmorI.png",
+      "Desc": "没有携带任何装备的弈子们获得30护甲和魔法抗性。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_MakeshiftArmorII",
+      "ZhName": "应急护甲 II",
+      "Tier": "gold",
+      "IconFile": "DA_MakeshiftArmorII.png",
+      "Desc": "没有携带任何装备的弈子们获得50护甲和魔法抗性。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_MarksmanApprentice",
+      "ZhName": "射手学徒",
+      "Tier": "silver",
+      "IconFile": "DA_MarksmanApprentice.png",
+      "Desc": "获得1个【反曲之弓】。在3个玩家对战回合后，获得1个【暴风大剑】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_MaxBuild",
+      "ZhName": "顶尖构筑",
+      "Tier": "gold",
+      "IconFile": "DA_MaxBuild.png",
+      "Desc": "获得10次免费商店刷新。当你到达9级时，获得3次免费商店刷新和1个【英雄复制器】。 2020【银河战争】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Min_Max",
+      "ZhName": "可大可小",
+      "Tier": "prismatic",
+      "IconFile": "DA_Min_Max.png",
+      "Desc": "获得1个【金制拆卸器】、4件随机基础装备和4金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_MissedConnections",
+      "ZhName": "别再错过",
+      "Tier": "silver",
+      "IconFile": "DA_MissedConnections.png",
+      "Desc": "获得每个1费弈子各1个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_MoneyHungryPlus",
+      "ZhName": "贪财+",
+      "Tier": "gold",
+      "IconFile": "DA_MoneyHungryPlus.png",
+      "Desc": "立刻获得13金币，然后在每个阶段开始时获得7金币。拾取金币会令你的小小英雄变大。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_MoneyHungry_NotBroken",
+      "ZhName": "贪财",
+      "Tier": "gold",
+      "IconFile": "DA_MoneyHungry_NotBroken.png",
+      "Desc": "立刻获得7金币，然后在每个阶段开始时获得7金币。拾取金币会令你的小小英雄变大。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_MoneyMonsoon",
+      "ZhName": "摇钱树",
+      "Tier": "prismatic",
+      "IconFile": "DA_MoneyMonsoon.png",
+      "Desc": "立刻并在剩余游戏时间内每回合获得7金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_NestingAnvils",
+      "ZhName": "锻造器套娃",
+      "Tier": "prismatic",
+      "IconFile": "DA_NestingAnvils.png",
+      "Desc": "获得1个【神器锻造器】。在你开启它之后，获得1个【基础装备锻造器】。开启这个【基础装备锻造器】后，又获得6金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_NestingAnvilsPlus",
+      "ZhName": "锻造器套娃+",
+      "Tier": "prismatic",
+      "IconFile": "DA_NestingAnvilsPlus.png",
+      "Desc": "获得1个【神器锻造器】。在你开启它之后，获得1个【基础装备锻造器】。开启这个【基础装备锻造器】后，又获得8金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_NoScoutNoPivot",
+      "ZhName": "不侦察，不变阵",
+      "Tier": "gold",
+      "IconFile": "DA_NoScoutNoPivot.png",
+      "Desc": "在玩家对战回合登场参战后，弈子无法再回到备战席或出售。在玩家对战回合后，你的弈子们获得1%生命值、1%物理加成和法术加成。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Oceansong19_EconAugment",
+      "ZhName": "赶海",
+      "Tier": "prismatic",
+      "IconFile": "DA_Oceansong19_EconAugment.png",
+      "Desc": "在每场玩家对战后，被【海之歌】乐器强化的每个不同的【海之歌】弈子都有几率发掘一些战利品！获得1个【塔里克】、1个【佐伊】和1个【雷克顿】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Olaf19_HeroAugment",
+      "ZhName": "狂斧渐强音",
+      "Tier": "silver",
+      "IconFile": "DA_Olaf19_HeroAugment.png",
+      "Desc": "获得1个【奥拉夫】。你最强大的那个【奥拉夫】成为一个远程物理射手。他的技能现在是单体目标技能，每次施放都会使该技能变得更强。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Omelas",
+      "ZhName": "假人祭品",
+      "Tier": "gold",
+      "IconFile": "DA_Omelas.png",
+      "Desc": "获得1个拥有60%伤害减免的【训练假人】。在它存活时，你的弈子受到的所有伤害都会转移给该假人。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_OneBuffTwoBuff",
+      "ZhName": "1个霸符，2个霸符",
+      "Tier": "prismatic",
+      "IconFile": "DA_OneBuffTwoBuff.png",
+      "Desc": "获得1个【红霸符】、1个【蓝霸符】和1个【英雄复制器】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_OneTwoFive",
+      "ZhName": "一，二，五！",
+      "Tier": "silver",
+      "IconFile": "DA_OneTwoFive.png",
+      "Desc": "获得1件随机基础装备、2金币和1个随机5费弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_OneTwosThree",
+      "ZhName": "一二二三",
+      "Tier": "silver",
+      "IconFile": "DA_OneTwosThree.png",
+      "Desc": "获得2个1费弈子、2个2费弈子和1个3费弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PandorasBench",
+      "ZhName": "潘朵拉的备战席",
+      "Tier": "silver",
+      "IconFile": "DA_PandorasBench.png",
+      "Desc": "在每个回合开始时，处在备战席最右侧3个栏位的弈子变为随机的同费用弈子。获得1金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PandorasBox",
+      "ZhName": "潘朵拉的盒子",
+      "Tier": "prismatic",
+      "IconFile": "DA_PandorasBox.png",
+      "Desc": "你棋盘上的弈子永久变形为1个比自身高1费的随机弈子(最高5费)。然后重铸你的所有装备，获得1个随机黄金阶强化符文，并获得1件随机成装。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PandorasItemsI",
+      "ZhName": "潘朵拉的装备",
+      "Tier": "silver",
+      "IconFile": "DA_PandorasItemsI.png",
+      "Desc": "回合开始时：你备战席上的装备会随机变化。 获得1件随机基础装备。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PandorasItemsIII",
+      "ZhName": "潘朵拉的装备 III",
+      "Tier": "prismatic",
+      "IconFile": "DA_PandorasItemsIII.png",
+      "Desc": "回合开始时：你备战席上的装备会随机变化。 获得1件光明武器。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PandorasItemsIIPlus",
+      "ZhName": "潘朵拉的装备 II+",
+      "Tier": "gold",
+      "IconFile": "DA_PandorasItemsIIPlus.png",
+      "Desc": "回合开始时：你备战席上的装备会随机变化。 获得2件随机基础装备和4金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PartialAscension",
+      "ZhName": "部分飞升",
+      "Tier": "silver",
+      "IconFile": "DA_PartialAscension.png",
+      "Desc": "在战斗开始12秒后，你的弈子们会获得20%伤害增幅。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PatienceIsAVirtue",
+      "ZhName": "耐心是一种美德",
+      "Tier": "silver",
+      "IconFile": "DA_PatienceIsAVirtue.png",
+      "Desc": "立刻获得5次刷新。每回合，如果你在上一回合未购买任何弈子，则会获得1次免费刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PatientStudy",
+      "ZhName": "耐心学习",
+      "Tier": "gold",
+      "IconFile": "DA_PatientStudy.png",
+      "Desc": "在与玩家的战斗后，如果你赢了则获得2经验，如果你输了则获得3经验。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Pentakill19_GatheringStorm",
+      "ZhName": "风暴聚集",
+      "Tier": "gold",
+      "IconFile": "DA_Pentakill19_GatheringStorm.png",
+      "Desc": "每次通过【五杀乐队】羁绊处决1个敌人时，你的【五杀乐队】弈子都会永久获得8生命值。获得1个【奥拉夫】、1个【纳尔】和1个【卡尔萨斯】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Pilfer",
+      "ZhName": "挖角",
+      "Tier": "gold",
+      "IconFile": "DA_Pilfer.png",
+      "Desc": "每回合，获得你在上场战斗中首先击杀的那个弈子的1个1星复制体。当你通过这种方式获得的弈子总价值达到21金币时，获得1个【窃贼手套】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Pinata",
+      "ZhName": "皮纳塔",
+      "Tier": "gold",
+      "IconFile": "DA_Pinata.png",
+      "Desc": "获得1个携带着3个【巨人腰带】的【训练假人】。你的【训练假人】每受到700伤害，就会掉落1金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PlotArmor",
+      "ZhName": "应急护盾",
+      "Tier": "gold",
+      "IconFile": "DA_PlotArmor.png",
+      "Desc": "你的队伍获得10护甲和魔法抗性。在生命值降至50%以下时，这个加成提升至40，持续至战斗结束。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PortableForge",
+      "ZhName": "便携锻炉",
+      "Tier": "gold",
+      "IconFile": "DA_PortableForge.png",
+      "Desc": "在4件神器中选择1件。神器是可以提供独特效果的强力装备。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PrismaticDestiny",
+      "ZhName": "棱彩命运",
+      "Tier": "prismatic",
+      "IconFile": "DA_PrismaticDestiny.png",
+      "Desc": "获得1个随机的棱彩阶强化符文和2金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PrismaticDestinyPlus",
+      "ZhName": "棱彩命运+",
+      "Tier": "prismatic",
+      "IconFile": "DA_PrismaticDestinyPlus.png",
+      "Desc": "获得1个随机的棱彩阶强化符文和7金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PrismaticTicket",
+      "ZhName": "棱彩门票",
+      "Tier": "prismatic",
+      "IconFile": "DA_PrismaticTicket.png",
+      "Desc": "每次商店刷新时，你都有45%几率获得1次免费刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_PromisedProtection",
+      "ZhName": "承诺之护",
+      "Tier": "gold",
+      "IconFile": "DA_PromisedProtection.png",
+      "Desc": "获得1个【圣盾使的誓约】。【圣盾使的誓约】为其携带者提供自所有来源的20%额外法力值和175最大生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_QuickStreaks",
+      "ZhName": "连败连胜才能连鸡",
+      "Tier": "silver",
+      "IconFile": "DA_QuickStreaks.png",
+      "Desc": "你现在赢得或输掉对战后，增加的连胜或连败数翻倍。获得2金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_RadiantRascal",
+      "ZhName": "光明无赖",
+      "Tier": "prismatic",
+      "IconFile": "DA_RadiantRascal.png",
+      "Desc": "获得1个【光明版窃贼手套】。其能为携带者每回合随机配备2件光明武器。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_RadiantRelic",
+      "ZhName": "光明圣物",
+      "Tier": "prismatic",
+      "IconFile": "DA_RadiantRelic.png",
+      "Desc": "从5件光明武器中选择1件。获得1个【装备拆卸器】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_RanduinsOmenAugment",
+      "ZhName": "兰顿之兆",
+      "Tier": "gold",
+      "IconFile": "DA_RanduinsOmenAugment.png",
+      "Desc": "获得1个【兰顿之兆】，该装备能提供33护甲和魔法抗性给携带者和1格内的友军。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Recombobulator",
+      "ZhName": "变形重组器",
+      "Tier": "silver",
+      "IconFile": "DA_Recombobulator.png",
+      "Desc": "你棋盘上的弈子们永久变形为1个比自身高1费的随机弈子(最高5费)。获得2个【装备拆卸器】和3次免费刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Renegade19_HighRolling",
+      "ZhName": "丶掷骰犭王人灬",
+      "Tier": "gold",
+      "IconFile": "DA_Renegade19_HighRolling.png",
+      "Desc": "【非主流】击杀敌人时有几率掉落战利品，且该几率会基于暴击几率提升。战利品的价值也可以触发暴击，从而提供更多的奖励。获得1个【奇亚娜】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Renekton19_HeroAugment",
+      "ZhName": "救生员值班中",
+      "Tier": "gold",
+      "IconFile": "DA_Renekton19_HeroAugment.png",
+      "Desc": "获得1个【雷克顿】。你最强大的那个【雷克顿】成为一个物理战士。他在战斗开始时会惬意地晒着日光浴，但当1名友军陷入危险时会跳入战场。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Replication",
+      "ZhName": "反响",
+      "Tier": "gold",
+      "IconFile": "DA_Replication.png",
+      "Desc": "在3件基础装备中选择1件。在接下来的2回合，获得1件该基础装备。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ReunionShowI",
+      "ZhName": "重聚演出",
+      "Tier": "silver",
+      "IconFile": "DA_ReunionShowI.png",
+      "Desc": "获得总价值10金币且拥有同一羁绊的弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ReunionShowII",
+      "ZhName": "重聚演出 II",
+      "Tier": "gold",
+      "IconFile": "DA_ReunionShowII.png",
+      "Desc": "获得总价值16金币且拥有同一羁绊的弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_RollingForDays",
+      "ZhName": "D个痛快！",
+      "Tier": "silver",
+      "IconFile": "DA_RollingForDays.png",
+      "Desc": "获得10次免费商店刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Royalties",
+      "ZhName": "版税",
+      "Tier": "prismatic",
+      "IconFile": "DA_Royalties.png",
+      "Desc": "获得1个【金铲铲冠冕】和2金币。在剩余游戏时间内，每回合获得2金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SalvageBin",
+      "ZhName": "打捞桶",
+      "Tier": "gold",
+      "IconFile": "DA_SalvageBin.png",
+      "Desc": "立刻获得1件随机成装，并在8个玩家对战回合之后提供1个基础装备。出售弈子会将其携带的成装拆分成基础装备(冠冕系装备和纹章除外)。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SalvageBinPlus",
+      "ZhName": "打捞桶+",
+      "Tier": "gold",
+      "IconFile": "DA_SalvageBinPlus.png",
+      "Desc": "立刻获得1件随机成装，并在4个玩家对战回合后提供1个基础装备。出售弈子会将其携带的成装拆分成基础装备(冠冕系装备和纹章除外)。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SeraphimsStaff",
+      "ZhName": "炽天使之拥",
+      "Tier": "gold",
+      "IconFile": "DA_SeraphimsStaff.png",
+      "Desc": "获得1个【大天使之杖】。如果【大天使之杖】的携带者拥有110%或以上的法术加成，那么【大天使之杖】还会为其额外提供2法力回复。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Sett19_HeroAugment",
+      "ZhName": "爆梗重拳",
+      "Tier": "silver",
+      "IconFile": "DA_Sett19_HeroAugment.png",
+      "Desc": "获得1个【瑟提】。你最强大的那个【瑟提】成为一个物理战士。他现在可以出拳处决敌人，并将其揍飞。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ShimmerscaleEssence",
+      "ZhName": "金鳞精萃",
+      "Tier": "prismatic",
+      "IconFile": "DA_ShimmerscaleEssence.png",
+      "Desc": "获得1个【投机者之刃】。在6场玩家对战回合后，获得1个【大亨之铠】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ShoppingSpree",
+      "ZhName": "大买特买",
+      "Tier": "prismatic",
+      "IconFile": "DA_ShoppingSpree.png",
+      "Desc": "在你升级时，获得相当于你等级数+1的商店刷新次数。获得7金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SilverDestiny",
+      "ZhName": "白银命运",
+      "Tier": "silver",
+      "IconFile": "DA_SilverDestiny.png",
+      "Desc": "获得1个随机白银阶强化符文和2金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SilverDestinyPlus",
+      "ZhName": "白银命运+",
+      "Tier": "silver",
+      "IconFile": "DA_SilverDestinyPlus.png",
+      "Desc": "获得1个随机白银阶强化符文和4金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SilverDestinyPlusPlus",
+      "ZhName": "白银命运++",
+      "Tier": "silver",
+      "IconFile": "DA_SilverDestinyPlusPlus.png",
+      "Desc": "获得1个随机白银阶强化符文和7金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SilverSpoon",
+      "ZhName": "银汤匙",
+      "Tier": "silver",
+      "IconFile": "DA_SilverSpoon.png",
+      "Desc": "获得10经验值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Slammin",
+      "ZhName": "物尽其用",
+      "Tier": "gold",
+      "IconFile": "DA_Slammin.png",
+      "Desc": "获得3金币。在每场玩家对战回合结束时，如果你的备战席没有任何装备(消耗品除外)，获得2经验值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SlamminPlus",
+      "ZhName": "物尽其用+",
+      "Tier": "gold",
+      "IconFile": "DA_SlamminPlus.png",
+      "Desc": "立刻获得4金币和10经验值。在每场玩家对战回合结束时，如果你的备战席没有任何装备(消耗品除外)，获得2经验值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SliceOfLife",
+      "ZhName": "人生切片",
+      "Tier": "silver",
+      "IconFile": "DA_SliceOfLife.png",
+      "Desc": "每个阶段两次，获得一个随机弈子。它的费用会在每个阶段提升。这个效果会在收到1个5费弈子后结束。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SlightlyMagicRoll",
+      "ZhName": "轻量魔法投掷",
+      "Tier": "silver",
+      "IconFile": "DA_SlightlyMagicRoll.png",
+      "Desc": "投掷一个骰子。基于投出的点数获得奖励。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SmallGrabBag",
+      "ZhName": "小小福袋",
+      "Tier": "silver",
+      "IconFile": "DA_SmallGrabBag.png",
+      "Desc": "提供2件随机基础装备。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SoloLeveling",
+      "ZhName": "独自升级",
+      "Tier": "gold",
+      "IconFile": "DA_SoloLeveling.png",
+      "Desc": "在接下来的5个战斗回合，你的小队规模为1，但你登场的那个弈子拥有巨幅提升过的各属性。该弈子的每次击杀都会使你获得1经验值。在此之后，获得2件基础装备。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SoloPlate",
+      "ZhName": "单身板甲",
+      "Tier": "gold",
+      "IconFile": "DA_SoloPlate.png",
+      "Desc": "获得1个【石像鬼石板甲】。如果己方弈子在战斗开始时是所在排的唯一弈子并携带了【石像鬼石板甲】，该弈子获得17%最大生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SoulAwakening",
+      "ZhName": "灵魂唤醒",
+      "Tier": "prismatic",
+      "IconFile": "DA_SoulAwakening.png",
+      "Desc": "战斗开始时：你的队伍每秒获得1.5%物理加成和法术加成，持续10秒。在最大层数时，造成10%额外真实伤害。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SpeedyDoubleKill",
+      "ZhName": "一波带走俩",
+      "Tier": "gold",
+      "IconFile": "DA_SpeedyDoubleKill.png",
+      "Desc": "获得1个【鬼索的狂暴之刃】。当2名玩家淘汰后，获得40金币。 2021【命运之轮】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SpiritOfRedemption",
+      "ZhName": "救赎盔甲",
+      "Tier": "gold",
+      "IconFile": "DA_SpiritOfRedemption.png",
+      "Desc": "获得1个【振奋盔甲】。每5秒，【振奋盔甲】会为1格内的友军治疗8%已损失生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SpreadingRoots",
+      "ZhName": "蔓延之根",
+      "Tier": "gold",
+      "IconFile": "DA_SpreadingRoots.png",
+      "Desc": "获得1个随机纹章。在3场玩家对战回合后，获得另一个。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SpreadingRootsPlus",
+      "ZhName": "蔓延之根+",
+      "Tier": "gold",
+      "IconFile": "DA_SpreadingRootsPlus.png",
+      "Desc": "获得2个随机纹章和2金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_StaffSmith1",
+      "ZhName": "杖之工匠",
+      "Tier": "silver",
+      "IconFile": "DA_StaffSmith1.png",
+      "Desc": "获得1件由【无用大棒】合成的随机成装。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Staffsmith",
+      "ZhName": "杖之工匠 II",
+      "Tier": "gold",
+      "IconFile": "DA_Staffsmith.png",
+      "Desc": "立刻获得1件由【无用大棒】合成的随机成装，并在1个回合后再获得1件。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_StarOfTheShow",
+      "ZhName": "大明星",
+      "Tier": "prismatic",
+      "IconFile": "DA_StarOfTheShow.png",
+      "Desc": "获得1个2星1费非坦克弈子和1个该弈子某一羁绊的纹章。在3-1回合，额外获得6个该弈子的1星复制体。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_StatsOnStats",
+      "ZhName": "属性叠属性",
+      "Tier": "silver",
+      "IconFile": "DA_StatsOnStats.png",
+      "Desc": "立刻以及每过5个回合，获得2个提升属性的消耗品。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_StatsOnStatsII",
+      "ZhName": "属性叠属性 II",
+      "Tier": "gold",
+      "IconFile": "DA_StatsOnStatsII.png",
+      "Desc": "立刻以及每过5个回合，获得3个提升属性的消耗品。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Steamroll",
+      "ZhName": "跟上节奏",
+      "Tier": "silver",
+      "IconFile": "DA_Steamroll.png",
+      "Desc": "在赢得玩家对战后，获得1次免费商店刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SubmitToThePit",
+      "ZhName": "冲进舞池",
+      "Tier": "gold",
+      "IconFile": "DA_SubmitToThePit.png",
+      "Desc": "你和你的对手的前2排变为舞池。友军每在舞池中停留1秒，就会获得3%物理加成和法术加成。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SweetTreats",
+      "ZhName": "甜点",
+      "Tier": "prismatic",
+      "IconFile": "DA_SweetTreats.png",
+      "Desc": "获得1个【神器锻造器】。你的弈子每携带1件装备，你的队伍就会获得16生命值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Swiftstriker19_DeathByAThousandCuts",
+      "ZhName": "千刀万剐",
+      "Tier": "gold",
+      "IconFile": "DA_Swiftstriker19_DeathByAThousandCuts.png",
+      "Desc": "在【迅击鼓手】攻击250次和1000次后，都会获得1个【成装锻造器】和12金币。获得1个【吉格斯】和1个【芸阿娜】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SwordOverflow",
+      "ZhName": "大剑溢流",
+      "Tier": "prismatic",
+      "IconFile": "DA_SwordOverflow.png",
+      "Desc": "获得4个【暴风大剑】。你的【暴风大剑】提供+4%攻击速度。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_SwordSmith1",
+      "ZhName": "剑之工匠",
+      "Tier": "silver",
+      "IconFile": "DA_SwordSmith1.png",
+      "Desc": "获得1件由【暴风大剑】合成的随机成装。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Swordsmith",
+      "ZhName": "剑之工匠 II",
+      "Tier": "gold",
+      "IconFile": "DA_Swordsmith.png",
+      "Desc": "立刻获得1件由【暴风大剑】合成的随机成装，并在1个回合后再获得1件。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TacticiansKitchen",
+      "ZhName": "锅铲厨房",
+      "Tier": "prismatic",
+      "IconFile": "DA_TacticiansKitchen.png",
+      "Desc": "获得1个随机纹章。在3个回合后，获得1个【金锅铲冠冕】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TankApprentice",
+      "ZhName": "坦克学徒",
+      "Tier": "silver",
+      "IconFile": "DA_TankApprentice.png",
+      "Desc": "获得1个【巨人腰带】。在3个玩家对战回合后，获得1个【负极斗篷】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TeamBuilding",
+      "ZhName": "团队建设",
+      "Tier": "silver",
+      "IconFile": "DA_TeamBuilding.png",
+      "Desc": "获得1个【次级英雄复制器】。在5个玩家对战回合后获得另一个。 这个物品允许你能复制一个3费或以下的弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ThatsThatEspresso",
+      "ZhName": "浓缩咖啡",
+      "Tier": "gold",
+      "IconFile": "DA_ThatsThatEspresso.png",
+      "Desc": "获得1个【反曲之弓】。你的队伍获得10%攻击速度。战斗开始12秒后，该加成提升至30%。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TheDrop",
+      "ZhName": "Drop",
+      "Tier": "silver",
+      "IconFile": "DA_TheDrop.png",
+      "Desc": "战斗开始12秒后，你的队伍治疗12%最大生命值，并且敌人受到相当于8%最大生命值的真实伤害。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TheDropGold",
+      "ZhName": "Drop II",
+      "Tier": "gold",
+      "IconFile": "DA_TheDropGold.png",
+      "Desc": "战斗开始12秒后，你的队伍治疗16%最大生命值，并且敌人受到相当于12%最大生命值的真实伤害。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TheGoldenDragon",
+      "ZhName": "金霖龙",
+      "Tier": "gold",
+      "IconFile": "DA_TheGoldenDragon.png",
+      "Desc": "获得1个【大亨之铠】。携带【大亨之铠】的弈子们占用+1个弈子栏位，但获得600生命值和15%伤害减免。 【大亨之铠】提供金币，以及战斗力。 2022【巨龙之境】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TheTower",
+      "ZhName": "高塔",
+      "Tier": "silver",
+      "IconFile": "DA_TheTower.png",
+      "Desc": "获得1个巨大的【训练假人】。每4秒，电击距离最近的3名敌人，造成5%最大生命值真实伤害。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TheTraitTree",
+      "ZhName": "羁绊树",
+      "Tier": "prismatic",
+      "IconFile": "DA_TheTraitTree.png",
+      "Desc": "获得3个随机纹章和2金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TheTraitTreePlus",
+      "ZhName": "羁绊树+",
+      "Tier": "prismatic",
+      "IconFile": "DA_TheTraitTreePlus.png",
+      "Desc": "获得3个随机纹章、1个【装备重铸器】和4金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ThreeFourTime",
+      "ZhName": "四分之三拍",
+      "Tier": "silver",
+      "IconFile": "DA_ThreeFourTime.png",
+      "Desc": "立刻获得3金币、3玩家生命值和3次刷新，并在4个回合后获得1个随机3费弈子。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ThreeStepsAhead",
+      "ZhName": "武者之心，灭而后生",
+      "Tier": "prismatic",
+      "IconFile": "DA_ThreeStepsAhead.png",
+      "Desc": "你下3次输掉玩家对战时，每次都会获得1个5费弈子和2件基础装备。 2026【星神】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TimeSkip",
+      "ZhName": "时间跳跃",
+      "Tier": "gold",
+      "IconFile": "DA_TimeSkip.png",
+      "Desc": "在接下来的3个回合中禁用你的商店。然后获得32经验值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TonsOfStatsI",
+      "ZhName": "成吨的属性",
+      "Tier": "gold",
+      "IconFile": "DA_TonsOfStatsI.png",
+      "Desc": "你的队伍获得44生命值、4%物理加成、4%法术加成、4护甲、4魔法抗性、4%攻击速度和4法力值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TonsOfStatsII",
+      "ZhName": "成吨的属性！",
+      "Tier": "prismatic",
+      "IconFile": "DA_TonsOfStatsII.png",
+      "Desc": "你的队伍获得88生命值、8%物理加成、8%法术加成、8护甲、8魔法抗性、8%攻击速度和8法力值。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TradeSector",
+      "ZhName": "DD街区",
+      "Tier": "gold",
+      "IconFile": "DA_TradeSector.png",
+      "Desc": "每回合获得1次商店刷新。获得2金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TradeSectorPlus",
+      "ZhName": "DD街区+",
+      "Tier": "gold",
+      "IconFile": "DA_TradeSectorPlus.png",
+      "Desc": "每回合获得1次商店刷新。获得8金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TraitLadder",
+      "ZhName": "羁绊天梯",
+      "Tier": "prismatic",
+      "IconFile": "DA_TraitLadder.png",
+      "Desc": "获得1个随机纹章。在1场玩家对战回合中登场2个非单人羁绊后，获得1个奖励。此后提高获得奖励所需的羁绊数，以及奖励的大小。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TrueDamage19_PainIntoPassion",
+      "ZhName": "化痛苦为激情",
+      "Tier": "prismatic",
+      "IconFile": "DA_TrueDamage19_PainIntoPassion.png",
+      "Desc": "处于A面时，你每收集30【珠光贵气】，【真实伤害】弈子就会获得1%攻击速度和10生命值。处于B面时，输掉战斗后获得3金币。 获得1个【凯南】、1个【奇亚娜】和1个【赛娜】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_TwinGuardians",
+      "ZhName": "双子守护神",
+      "Tier": "silver",
+      "IconFile": "DA_TwinGuardians.png",
+      "Desc": "如果你的第一排有且只有2个弈子，为他们提供100生命值、35护甲和35魔抗。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_URF",
+      "ZhName": "厨神阿福",
+      "Tier": "gold",
+      "IconFile": "DA_URF.png",
+      "Desc": "获得1个【金铲铲】。【金铲铲】和【金锅锅】系装备获得20%攻击速度和3法力回复。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_UpwardMobility",
+      "ZhName": "上进心",
+      "Tier": "prismatic",
+      "IconFile": "DA_UpwardMobility.png",
+      "Desc": "购买经验值的费用减少1。每当你升级时，获得2生命值和2次商店刷新。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_UrfsGrabBag",
+      "ZhName": "阿福的百宝袋",
+      "Tier": "prismatic",
+      "IconFile": "DA_UrfsGrabBag.png",
+      "Desc": "获得1个【金铲铲】、3件随机基础装备和5金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_VIPAccess",
+      "ZhName": "盲盒",
+      "Tier": "silver",
+      "IconFile": "DA_VIPAccess.png",
+      "Desc": "获得1个随机黄金阶强化符文，但会失去5金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_VIPAccessII",
+      "ZhName": "盲盒 II",
+      "Tier": "gold",
+      "IconFile": "DA_VIPAccessII.png",
+      "Desc": "获得1个随机棱彩阶强化符文，但会失去8金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_VIPAccessIIPlus",
+      "ZhName": "盲盒 II",
+      "Tier": "gold",
+      "IconFile": "DA_VIPAccessIIPlus.png",
+      "Desc": "获得1个随机棱彩阶强化符文，但会失去12金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_VIPAccessPlus",
+      "ZhName": "盲盒",
+      "Tier": "silver",
+      "IconFile": "DA_VIPAccessPlus.png",
+      "Desc": "获得1个随机黄金阶强化符文，但会失去8金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_VIPAccessPlusPlus",
+      "ZhName": "盲盒",
+      "Tier": "silver",
+      "IconFile": "DA_VIPAccessPlusPlus.png",
+      "Desc": "获得1个随机黄金阶强化符文，但会失去14金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_VerticalityI",
+      "ZhName": "纵深",
+      "Tier": "silver",
+      "IconFile": "DA_VerticalityI.png",
+      "Desc": "每有1名拥有相同羁绊的友军，这些弈子们就会获得1%物理加成、1%法术加成、1.5护甲和1.5魔法抗性。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_VerticalityII",
+      "ZhName": "纵深 II",
+      "Tier": "gold",
+      "IconFile": "DA_VerticalityII.png",
+      "Desc": "每有1名拥有相同羁绊的友军，这些弈子们就会获得2%物理加成、2%法术加成、2护甲和2魔法抗性。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_VerticalityIII",
+      "ZhName": "纵深 III",
+      "Tier": "prismatic",
+      "IconFile": "DA_VerticalityIII.png",
+      "Desc": "每有1名拥有相同羁绊的友军，这些弈子们就会获得3.5%物理加成、3.5%法术加成、3护甲和3魔法抗性。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_WandOverflow",
+      "ZhName": "法杖溢流",
+      "Tier": "prismatic",
+      "IconFile": "DA_WandOverflow.png",
+      "Desc": "获得4个【无用大棒】。你的【无用大棒】提供+5%攻击速度。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_Warpath",
+      "ZhName": "征战之路",
+      "Tier": "gold",
+      "IconFile": "DA_Warpath.png",
+      "Desc": "获得1个2星2费弈子。在造成80玩家伤害后，获得1个装有高费弈子们和装备的宝箱。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_WeStickTogether",
+      "ZhName": "水乳交融",
+      "Tier": "prismatic",
+      "IconFile": "DA_WeStickTogether.png",
+      "Desc": "获得1个随机羁绊的纹章和1个【成装锻造器】。拥有该羁绊的友军获得25%攻击速度。 2025【双城之战2】全球总决赛",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_WorldTour",
+      "ZhName": "世界巡演",
+      "Tier": "silver",
+      "IconFile": "DA_WorldTour.png",
+      "Desc": "每过7场玩家对战，获得1个【成装锻造器】。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_WorththeWait",
+      "ZhName": "值得等待",
+      "Tier": "gold",
+      "IconFile": "DA_WorththeWait.png",
+      "Desc": "获得1个随机1费弈子。每回合开始时都会获得该弈子的又一个1星复制体，持续至本局游戏结束。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_WorththeWaitII",
+      "ZhName": "值得等待 II",
+      "Tier": "prismatic",
+      "IconFile": "DA_WorththeWaitII.png",
+      "Desc": "获得2个相同的随机2费弈子。每回合开始时都会获得该弈子的另一个1星副本，持续至本局游戏结束。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_WovenMagic",
+      "ZhName": "纺织魔法",
+      "Tier": "gold",
+      "IconFile": "DA_WovenMagic.png",
+      "Desc": "获得1件随机基础装备。你的弈子们每消耗2200法力值，就会提供1件额外基础装备(最大：0/3)。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_YoungAndWildAndFree",
+      "ZhName": "不拘一格",
+      "Tier": "silver",
+      "IconFile": "DA_YoungAndWildAndFree.png",
+      "Desc": "选秀环节期间，你可自由移动。获得5金币。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ZZRotAugment",
+      "ZhName": "兹若特传送门",
+      "Tier": "gold",
+      "IconFile": "DA_ZZRotAugment.png",
+      "Desc": "获得1个【兹若特传送门】，该装备能召唤1个大型虚灵。",
+      "AvgPlace": 4.5
+    },
+    {
+      "Key": "DA_ZekesHeraldAugment",
+      "ZhName": "基克的先驱",
+      "Tier": "gold",
+      "IconFile": "DA_ZekesHeraldAugment.png",
+      "Desc": "获得1个【基克的先驱】，该装备能提供33%攻击速度给携带者和同一排2格内的友军。",
+      "AvgPlace": 4.5
+    }
+  ],
+  "TopByTier": {
+    "silver": [
+      "强化之能量",
+      "战时补给：反曲之弓",
+      "窃贼帮派",
+      "带之工匠",
+      "拳击课程",
+      "节外生枝"
+    ],
+    "gold": [
+      "四之力",
+      "等待得值",
+      "志存高远",
+      "稀有珍藏",
+      "高级贷款",
+      "高级贷款+"
+    ],
+    "prismatic": [
+      "法师之环",
+      "法师之冕",
+      "编舞师之环",
+      "编舞师之冕",
+      "摇滚恶魔之环",
+      "摇滚恶魔之冕"
+    ]
+  }
+}
