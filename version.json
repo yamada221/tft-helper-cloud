@@ -1,6 +1,6 @@
-{
-  "LatestVersion": "9.1.1",
-  "ReleaseNotes": "1. 修复「清空」一键清空前/中/后期全部阶段；2. 新增钱不够/备战席满单槽位智能暂缓 2.5 秒（不关闭选牌助手总开关，有钱或刷新自动恢复）。",
-  "DownloadUrl": "https://github.com/yamada221/tft-helper-cloud/releases/latest",
-  "UpdatedAt": "2026-12-08T20:07:11-05:00"
+﻿{
+    "LatestVersion":  "9.1.2",
+    "ReleaseNotes":  "1. 全新海克斯曜石金虚拟化「推荐阵容」窗口（毫秒级打开 + 60FPS 滚轮丝滑浏览 + 去掉空装备灰框）；\n2. 修复启动时旧版白色幽灵窗残留闪烁问题；\n3. 包含 v9.1.1 清空全阶段与单槽智能暂缓优化。",
+    "DownloadUrl":  "https://github.com/yamada221/tft-helper-cloud/releases/latest",
+    "UpdatedAt":  "2026-12-08T20:14:35-05:00"
 }
